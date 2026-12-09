@@ -1,4 +1,4 @@
-![Inari Observatory — a ringed planet emerging from shadow](inari-observatory.svg)
+![Inari Observatory — Artificial Intelligence & Planetary Science](inari-observatory.svg?v=2)
 
 ## About
 
